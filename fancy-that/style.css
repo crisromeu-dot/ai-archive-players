@@ -58,6 +58,10 @@ body {
   height: 100%;
 }
 
+.player__icon[hidden] {
+  display: none;
+}
+
 .player__copy {
   min-width: 0;
 }
