@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fancy That · June Wilder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="player" aria-label="Audio player for Fancy That by June Wilder">
+    <section class="player__header">
+      <button class="player__toggle" type="button" aria-label="Play Fancy That" aria-pressed="false">
+        <img class="player__icon player__icon--play" src="play.svg" alt="">
+        <img class="player__icon player__icon--pause" src="pause.svg" alt="" hidden>
+      </button>
+
+      <div class="player__copy">
+        <h1>Fancy That</h1>
+        <p>June Wilder</p>
+      </div>
+    </section>
+
+    <label class="sr-only" for="progress">Playback position</label>
+    <input
+      class="player__progress"
+      id="progress"
+      type="range"
+      min="0"
+      max="100"
+      value="0"
+      step="0.01"
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="0"
+      aria-label="Playback position"
+    >
+
+    <audio id="audio" preload="metadata">
+      <source src="fancy-that.mp3" type="audio/mpeg">
+    </audio>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
